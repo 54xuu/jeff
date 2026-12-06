@@ -4,14 +4,14 @@
 
 ## 规则文件分层
 
-- **全局通用规则**（开发规范、笔记管理、MySQL 规范、SWR 镜像、输出规则、ZCode 记忆文件管理）：见 `/home/xujian/.agents/AGENTS.md`（唯一权威源，所有工具共用）。ZCode 会话默认加载的 `~/.zcode/AGENTS.md` 仅是指向该文件的指针。
+- **全局通用规则**（开发规范、笔记管理、MySQL 规范、SWR 镜像、输出规则、ZCode 记忆文件管理）：见 `~/.agents/AGENTS.md`（唯一权威源，Linux 与 Windows 两平台共用，Cursor / Codex / Antigravity / ZCode 共用；Windows 路径为 `%USERPROFILE%\.agents\AGENTS.md`）。`~/.codex/AGENTS.md`、`~/.zcode/AGENTS.md` 等工具入口都是指向该文件的软链，不是第二份正文。
 - **本文件**：只保留每次任务都会用到的 jeff 项目硬规则（版本号、Git、三平台交付门槛、必跑测试）。篇幅大的细则拆在 [`docs/agents/`](docs/agents/)，见下方「细则索引」，**命中对应场景时必须先读再做**。
 - **UI 与交互**：新增或修改界面前必须阅读 [`docs/ui-interaction-guidelines.md`](docs/ui-interaction-guidelines.md)，按其中的对象归属、状态和验收流程实施；收尾说明需记录布局、状态与真实数据验证结果。
 - **领域词汇与决策**：Agent、项目群、执行引擎等术语见 [`CONTEXT.md`](CONTEXT.md)；会影响长期数据边界的决定记录在 [`docs/adr/`](docs/adr/)。
 
 ## ZCode 记忆文件
 
-本项目记忆位于 `/home/xujian/.zcode/cli/memories/projects/jeff-1d2f0b1cdfcc2a44/memory/`。格式、索引和维护规则统一遵循 `/home/xujian/.agents/AGENTS.md` 第 6 节。
+本项目记忆位于 `/home/xujian/.zcode/cli/memories/projects/jeff-1d2f0b1cdfcc2a44/memory/`。格式、索引和维护规则原定义在已删除的 `/home/xujian/.agents/AGENTS.md` 第 7 节；现行 `~/.agents/AGENTS.md` 与 `~/.codex/AGENTS.md` 均无对应内容，需要时再补充。
 
 ## 细则索引（按场景读取）
 
